@@ -6,7 +6,7 @@ The project activity is a renewable power generation activity which incorporates
 __________________
 Authorized Project Contact: CREDUCE TECHNOLOGIES PRIVATE LIMITED
 ___________________________
-![](https://www.ucarbonregistry.io/images/frontend/images/logo.png)## India's Fastest, Largest, Low Cost and Simple Carbon & Water Credits Protocol + Registry
+![](https://www.ucarbonregistry.io/images/frontend/images/logo.png)## India's Fastest, Largest, Low Cost Carbon & Water Credits Protocol + Registry
 _________________________
 ## UNIVERSAL CARBON REGISTRY (SINCE 11 JULY 2021) FIRST AND LARGEST VOLUNTARY CARBON REGISTRY IN INDIA
 ______________
